@@ -2,6 +2,7 @@
 """
 SoundSource Management Engine Prototype
 Grounded in universal principles. Ready for testing.
+Updated 2026-12-03 with dated primary-source ledger.
 """
 
 import json
@@ -92,12 +93,14 @@ def main():
 
     print("\nDrift / Notes from Ledger:")
     for row in ledger:
-        if "medium" in row.get("confidence", "") or "low" in row.get("confidence", ""):
-            print(f"  • {row['metric']}: confidence={row['confidence']} — verify primary source")
+        conf = row.get("confidence", "")
+        if "medium" in conf or "low" in conf:
+            print(f"  • {row['metric']}: confidence={conf} — verify primary source")
 
     print("\n" + "=" * 60)
     print("Test complete. Modify sample data and re-run to explore scenarios.")
     print("No capital is at risk in this prototype.")
+    print("Ready for local testing. Feed real sourced metrics into the ledger.")
 
 if __name__ == "__main__":
     main()

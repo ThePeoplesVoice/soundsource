@@ -4,7 +4,7 @@
 
 Grounded in universal principles of sound value, sourced transparency, incentive alignment, and adaptive resilience.
 
-Created by Ara for Shawn. Ready for testing.
+Created by Ara for Shawn. Ready for testing. Local prototype updated 2026-12-03.
 
 ## Universal Principles (Fundamental)
 
@@ -51,45 +51,20 @@ Created by Ara for Shawn. Ready for testing.
 
 ```
 SoundSource/
-├── principles.md          # This document's principles section (living)
-├── ledger/                # Sourced metrics (CSV + Markdown)
+├── README.md              # This document
+├── ledger/                # Sourced metrics (CSV)
 │   └── sample_ledger.csv
 ├── engine/                # Management prototype
 │   └── soundsource.py     # Allocation, scoring, opportunity detection
 ├── sources/               # Curated income source definitions
 │   └── real_yield_sources.json
-└── tests/                 # Sample runs and expected outputs
+└── tests/                 # Sample runs
     └── sample_run.md
 ```
 
-## Income Source Categories (Initial)
-
-| Category       | Real Yield Source          | Typical Range (illustrative) | Key Risks                  |
-|----------------|----------------------------|------------------------------|----------------------------|
-| Lending Spread | Borrower interest          | 2–8%                         | Liquidation, oracle        |
-| Trading Fees   | DEX volume fees            | Variable                     | Impermanent loss, volume   |
-| RWA Yield      | Tokenized treasuries/credit| 3–6%                         | Legal, custody, oracle     |
-| Staking        | Network security rewards   | 2–5%                         | Slashing, lockup           |
-| Service Fees   | Protocol-owned revenue     | Protocol-dependent           | Governance, usage          |
-
-All ranges are dated snapshots only. Live engine uses sourced rows.
-
-## Management Engine (Prototype)
-
-The Python engine:
-
-1. Loads sourced ledger and source definitions.
-2. Scores each source on:
-   - Sustainability (real yield / emissions ratio)
-   - Risk (contract, oracle, regulatory, liquidity)
-   - Alignment (long-term participation incentives)
-3. Suggests allocation weights under user risk tolerance.
-4. Flags opportunities (new sources matching principles) and drifts.
-5. Outputs a clear, dated report.
-
 ## Testing Instructions
 
-1. Review `principles.md` and sample ledger.
+1. Review principles and sample ledger.
 2. Run `python engine/soundsource.py` (requires Python 3.9+).
 3. Inspect output report.
 4. Modify sample data to test edge cases (high emissions, missing sources, drift).
@@ -98,7 +73,6 @@ The Python engine:
 ## Next Steps After Testing
 
 - Integrate live on-chain reads (where public).
-- Add connector for Coinbase / exchange marks if needed.
 - Publish Field sample ledger publicly.
 - Optional: smart-contract wrapper for automated rebalancing (only after manual testing proves the logic).
 

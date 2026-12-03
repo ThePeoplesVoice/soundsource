@@ -9,7 +9,7 @@
     "alignment_score": 0.70,
     "typical_apy_range": [0.03, 0.08],
     "emissions_dependent": false,
-    "notes": "Mature protocol, real revenue from utilization. Oracle and liquidation risks present."
+    "notes": "Mature protocol, real revenue from utilization. Oracle and liquidation risks present. ~15.9B TVL as of Dec 2026."
   },
   {
     "id": "hyperliquid-fees",
@@ -21,7 +21,7 @@
     "alignment_score": 0.75,
     "typical_apy_range": [0.05, 0.15],
     "emissions_dependent": false,
-    "notes": "Strong real revenue. Newer, higher operational complexity."
+    "notes": "Strong real revenue (~3M 24h, hundreds of millions TTM). Newer, higher operational complexity."
   },
   {
     "id": "sky-rwa",
